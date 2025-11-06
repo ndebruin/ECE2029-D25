@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="TestBench_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="TestBench" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,732.001 ns"></ZoomEndTime>
+      <Cursor1Time time="100,238.002 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="100"></NameColumnWidth>
+      <ValueColumnWidth column_width="150"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="47" />
+   <wvobject fp_name="/TestBench/CLK" type="logic">
+      <obj_property name="ElementShortName">CLK</obj_property>
+      <obj_property name="ObjectShortName">CLK</obj_property>
+      <obj_property name="CustomSignalColor">#00FF00</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/RESET" type="logic">
+      <obj_property name="ElementShortName">RESET</obj_property>
+      <obj_property name="ObjectShortName">RESET</obj_property>
+      <obj_property name="CustomSignalColor">#E0FFFF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/PAU" type="logic">
+      <obj_property name="ElementShortName">PAU</obj_property>
+      <obj_property name="ObjectShortName">PAU</obj_property>
+      <obj_property name="CustomSignalColor">#E0FFFF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/REV" type="logic">
+      <obj_property name="ElementShortName">REV</obj_property>
+      <obj_property name="ObjectShortName">REV</obj_property>
+      <obj_property name="CustomSignalColor">#E0FFFF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/OFF" type="logic">
+      <obj_property name="ElementShortName">OFF</obj_property>
+      <obj_property name="ObjectShortName">OFF</obj_property>
+      <obj_property name="CustomSignalColor">#E0FFFF</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Aa" type="logic">
+      <obj_property name="ElementShortName">Aa</obj_property>
+      <obj_property name="ObjectShortName">Aa</obj_property>
+      <obj_property name="CustomSignalColor">#008080</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ab" type="logic">
+      <obj_property name="ElementShortName">Ab</obj_property>
+      <obj_property name="ObjectShortName">Ab</obj_property>
+      <obj_property name="CustomSignalColor">#008080</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ac" type="logic">
+      <obj_property name="ElementShortName">Ac</obj_property>
+      <obj_property name="ObjectShortName">Ac</obj_property>
+      <obj_property name="CustomSignalColor">#008080</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ad" type="logic">
+      <obj_property name="ElementShortName">Ad</obj_property>
+      <obj_property name="ObjectShortName">Ad</obj_property>
+      <obj_property name="CustomSignalColor">#008080</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ae" type="logic">
+      <obj_property name="ElementShortName">Ae</obj_property>
+      <obj_property name="ObjectShortName">Ae</obj_property>
+      <obj_property name="CustomSignalColor">#008080</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Af" type="logic">
+      <obj_property name="ElementShortName">Af</obj_property>
+      <obj_property name="ObjectShortName">Af</obj_property>
+      <obj_property name="CustomSignalColor">#008080</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ag" type="logic">
+      <obj_property name="ElementShortName">Ag</obj_property>
+      <obj_property name="ObjectShortName">Ag</obj_property>
+      <obj_property name="CustomSignalColor">#008080</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ba" type="logic">
+      <obj_property name="ElementShortName">Ba</obj_property>
+      <obj_property name="ObjectShortName">Ba</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Bb" type="logic">
+      <obj_property name="ElementShortName">Bb</obj_property>
+      <obj_property name="ObjectShortName">Bb</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Bc" type="logic">
+      <obj_property name="ElementShortName">Bc</obj_property>
+      <obj_property name="ObjectShortName">Bc</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Bd" type="logic">
+      <obj_property name="ElementShortName">Bd</obj_property>
+      <obj_property name="ObjectShortName">Bd</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Be" type="logic">
+      <obj_property name="ElementShortName">Be</obj_property>
+      <obj_property name="ObjectShortName">Be</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Bf" type="logic">
+      <obj_property name="ElementShortName">Bf</obj_property>
+      <obj_property name="ObjectShortName">Bf</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Bg" type="logic">
+      <obj_property name="ElementShortName">Bg</obj_property>
+      <obj_property name="ObjectShortName">Bg</obj_property>
+      <obj_property name="CustomSignalColor">#808000</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ca" type="logic">
+      <obj_property name="ElementShortName">Ca</obj_property>
+      <obj_property name="ObjectShortName">Ca</obj_property>
+      <obj_property name="CustomSignalColor">#F0E68C</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Cb" type="logic">
+      <obj_property name="ElementShortName">Cb</obj_property>
+      <obj_property name="ObjectShortName">Cb</obj_property>
+      <obj_property name="CustomSignalColor">#F0E68C</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Cc" type="logic">
+      <obj_property name="ElementShortName">Cc</obj_property>
+      <obj_property name="ObjectShortName">Cc</obj_property>
+      <obj_property name="CustomSignalColor">#F0E68C</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Cd" type="logic">
+      <obj_property name="ElementShortName">Cd</obj_property>
+      <obj_property name="ObjectShortName">Cd</obj_property>
+      <obj_property name="CustomSignalColor">#F0E68C</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ce" type="logic">
+      <obj_property name="ElementShortName">Ce</obj_property>
+      <obj_property name="ObjectShortName">Ce</obj_property>
+      <obj_property name="CustomSignalColor">#F0E68C</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Cf" type="logic">
+      <obj_property name="ElementShortName">Cf</obj_property>
+      <obj_property name="ObjectShortName">Cf</obj_property>
+      <obj_property name="CustomSignalColor">#F0E68C</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Cg" type="logic">
+      <obj_property name="ElementShortName">Cg</obj_property>
+      <obj_property name="ObjectShortName">Cg</obj_property>
+      <obj_property name="CustomSignalColor">#F0E68C</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Da" type="logic">
+      <obj_property name="ElementShortName">Da</obj_property>
+      <obj_property name="ObjectShortName">Da</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Db" type="logic">
+      <obj_property name="ElementShortName">Db</obj_property>
+      <obj_property name="ObjectShortName">Db</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Dc" type="logic">
+      <obj_property name="ElementShortName">Dc</obj_property>
+      <obj_property name="ObjectShortName">Dc</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Dd" type="logic">
+      <obj_property name="ElementShortName">Dd</obj_property>
+      <obj_property name="ObjectShortName">Dd</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/De" type="logic">
+      <obj_property name="ElementShortName">De</obj_property>
+      <obj_property name="ObjectShortName">De</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Df" type="logic">
+      <obj_property name="ElementShortName">Df</obj_property>
+      <obj_property name="ObjectShortName">Df</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Dg" type="logic">
+      <obj_property name="ElementShortName">Dg</obj_property>
+      <obj_property name="ObjectShortName">Dg</obj_property>
+      <obj_property name="CustomSignalColor">#FFD700</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ea" type="logic">
+      <obj_property name="ElementShortName">Ea</obj_property>
+      <obj_property name="ObjectShortName">Ea</obj_property>
+      <obj_property name="CustomSignalColor">#D2691E</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Eb" type="logic">
+      <obj_property name="ElementShortName">Eb</obj_property>
+      <obj_property name="ObjectShortName">Eb</obj_property>
+      <obj_property name="CustomSignalColor">#D2691E</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ec" type="logic">
+      <obj_property name="ElementShortName">Ec</obj_property>
+      <obj_property name="ObjectShortName">Ec</obj_property>
+      <obj_property name="CustomSignalColor">#D2691E</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ed" type="logic">
+      <obj_property name="ElementShortName">Ed</obj_property>
+      <obj_property name="ObjectShortName">Ed</obj_property>
+      <obj_property name="CustomSignalColor">#D2691E</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ee" type="logic">
+      <obj_property name="ElementShortName">Ee</obj_property>
+      <obj_property name="ObjectShortName">Ee</obj_property>
+      <obj_property name="CustomSignalColor">#D2691E</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ef" type="logic">
+      <obj_property name="ElementShortName">Ef</obj_property>
+      <obj_property name="ObjectShortName">Ef</obj_property>
+      <obj_property name="CustomSignalColor">#D2691E</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Eg" type="logic">
+      <obj_property name="ElementShortName">Eg</obj_property>
+      <obj_property name="ObjectShortName">Eg</obj_property>
+      <obj_property name="CustomSignalColor">#D2691E</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Fa" type="logic">
+      <obj_property name="ElementShortName">Fa</obj_property>
+      <obj_property name="ObjectShortName">Fa</obj_property>
+      <obj_property name="CustomSignalColor">#00FF7F</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Fb" type="logic">
+      <obj_property name="ElementShortName">Fb</obj_property>
+      <obj_property name="ObjectShortName">Fb</obj_property>
+      <obj_property name="CustomSignalColor">#00FF7F</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Fc" type="logic">
+      <obj_property name="ElementShortName">Fc</obj_property>
+      <obj_property name="ObjectShortName">Fc</obj_property>
+      <obj_property name="CustomSignalColor">#00FF7F</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Fd" type="logic">
+      <obj_property name="ElementShortName">Fd</obj_property>
+      <obj_property name="ObjectShortName">Fd</obj_property>
+      <obj_property name="CustomSignalColor">#00FF7F</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Fe" type="logic">
+      <obj_property name="ElementShortName">Fe</obj_property>
+      <obj_property name="ObjectShortName">Fe</obj_property>
+      <obj_property name="CustomSignalColor">#00FF7F</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Ff" type="logic">
+      <obj_property name="ElementShortName">Ff</obj_property>
+      <obj_property name="ObjectShortName">Ff</obj_property>
+      <obj_property name="CustomSignalColor">#00FF7F</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TestBench/Fg" type="logic">
+      <obj_property name="ElementShortName">Fg</obj_property>
+      <obj_property name="ObjectShortName">Fg</obj_property>
+      <obj_property name="CustomSignalColor">#00FF7F</obj_property>
+      <obj_property name="UseCustomSignalColor">true</obj_property>
+   </wvobject>
+</wave_config>

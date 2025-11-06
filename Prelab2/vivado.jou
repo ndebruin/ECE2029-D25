@@ -1,0 +1,18 @@
+#-----------------------------------------------------------
+# Vivado v2021.1 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:33 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Tue Apr  1 14:18:29 2025
+# Process ID: 20576
+# Current directory: C:/Users/Nicolas DeBruin/Documents/git/ECE2029Labs/Nic DeBruin - ECE2029-Prelab2
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent12460 C:\Users\Nicolas DeBruin\Documents\git\ECE2029Labs\Nic DeBruin - ECE2029-Prelab2\ECE2029-Prelab2.xpr
+# Log file: C:/Users/Nicolas DeBruin/Documents/git/ECE2029Labs/Nic DeBruin - ECE2029-Prelab2/vivado.log
+# Journal file: C:/Users/Nicolas DeBruin/Documents/git/ECE2029Labs/Nic DeBruin - ECE2029-Prelab2\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/Nicolas DeBruin/Documents/git/ECE2029Labs/Nic DeBruin - ECE2029-Prelab2/ECE2029-Prelab2.xpr}
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config {C:/Users/Nicolas DeBruin/Documents/git/ECE2029Labs/Nic DeBruin - ECE2029-Prelab2/testBench_behav.wcfg}
+source testBench.tcl
+close_sim

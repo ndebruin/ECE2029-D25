@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Webtalk v2021.1 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:33 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Tue Apr  1 14:13:22 2025
+# Process ID: 25584
+# Current directory: C:/Users/Nicolas DeBruin/Documents/git/ECE2029Labs/ECE2029-Prelab2/ECE2029-Prelab2.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source C:/Users/Nicolas DeBruin/Documents/git/ECE2029Labs/ECE2029-Prelab2/ECE2029-Prelab2.sim/sim_1/behav/xsim/xsim.dir/testBench_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: C:/Users/Nicolas DeBruin/Documents/git/ECE2029Labs/ECE2029-Prelab2/ECE2029-Prelab2.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: C:/Users/Nicolas DeBruin/Documents/git/ECE2029Labs/ECE2029-Prelab2/ECE2029-Prelab2.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source C:/Users/Nicolas -notrace
+couldn't read file "C:/Users/Nicolas": no such file or directory
+INFO: [Common 17-206] Exiting Webtalk at Tue Apr  1 14:13:22 2025...
